@@ -323,23 +323,24 @@ files = [
 
 [[package]]
 name = "apolo-cli"
-version = "26.11.2"
+version = "26.12.0"
 description = "Apolo Platform client"
 optional = false
 python-versions = ">=3.12.0"
 groups = ["main"]
 files = [
-    {file = "apolo_cli-26.11.2-py3-none-any.whl", hash = "sha256:e6958066435bc7702b37a4a599c0f330bf4792c328f71121a38a5354f6816f38"},
-    {file = "apolo_cli-26.11.2.tar.gz", hash = "sha256:a57d28758953776eb7a13f07db070c70dd76d71c7fb40e92343f1e09773bb8fd"},
+    {file = "apolo_cli-26.12.0-py3-none-any.whl", hash = "sha256:d6d2a930107b71f21709ae5a95d6612dda79739455d1967046faa947f5967eee"},
+    {file = "apolo_cli-26.12.0.tar.gz", hash = "sha256:be142d0ff726f24d2763441a8d201b299f13130163085ca95372e8867c8b6278"},
 ]
 
 [package.dependencies]
-apolo-sdk = ">=26.11.2"
+apolo-sdk = ">=26.12.0"
 certifi = "*"
 click = ">=8.3"
 humanize = ">=3.3"
 jedi = ">=0.16"
 prompt-toolkit = ">=3.0.13"
+pydantic = ">=2.12,<3"
 python-dateutil = ">=2.7.0"
 python-jose = ">=3.0.0"
 rich = ">=11.0.0"
@@ -3655,4 +3656,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4.0"
-content-hash = "7917803163f4f604286a9f58921a48311fdda79d53f826311b1e43dba99a9761"
+content-hash = "5cf69babd2c6021bad8d7b927d68c8e902702b164bc1865674ca48e5e2d29e6c"
